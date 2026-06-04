@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Account Settings</h1>
+    <h2>My Profile</h2>
+
+    <form>
+        <!-- Name -->
+        <label>Name</label>
+        <input type="text" placeholder="Enter name..." />
+        <small>*Only in capital letters</small>
+
+        <!-- Email -->
+        <label>E-mail</label>
+        <input type="email" placeholder="Enter E-mail address..." />
+
+        <!-- Date -->
+        <label>Date of Birth</label>
+        <input type="date" />
+
+        <!-- Gender -->
+        <label>Gender</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <!-- Upload -->
+        <label>Upload Image</label>
+        <input type="file" class="upload" />
+
+        <!-- Checkbox -->
+        <div class="checkbox">
+            <input type="checkbox">
+            <span>By signing up you agree to receive updates</span>
+        </div>
+
+        <!-- Button -->
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
